@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "resistor-axial",
+  "displayName": "220 ohm axial resistor",
+  "svgAsset": "resistor.svg",
+  "defaultSize": {
+    "width": 172,
+    "height": 33
+  },
+  "terminals": [
+    {
+      "id": "terminal1",
+      "label": "1",
+      "x": 0,
+      "y": 0.5,
+      "handleType": "target",
+      "showLabel": false
+    },
+    {
+      "id": "terminal2",
+      "label": "2",
+      "x": 1,
+      "y": 0.5,
+      "handleType": "source",
+      "showLabel": false
+    }
+  ],
+  "visualProperties": []
+}

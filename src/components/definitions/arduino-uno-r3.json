@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "arduino-uno-r3",
+  "displayName": "Arduino Uno R3",
+  "svgAsset": "arduino-uno.svg",
+  "defaultSize": {
+    "width": 286,
+    "height": 210
+  },
+  "terminals": [
+    {
+      "id": "pin13",
+      "label": "D13",
+      "x": 0.3837,
+      "y": 0.0476,
+      "handleType": "source",
+      "showLabel": false
+    },
+    {
+      "id": "gnd",
+      "label": "GND",
+      "x": 0.5796,
+      "y": 0.9524,
+      "handleType": "source",
+      "showLabel": false
+    }
+  ],
+  "visualProperties": []
+}

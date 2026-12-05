@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "led-5mm",
+  "displayName": "5 mm LED",
+  "svgAsset": "led.svg",
+  "defaultSize": {
+    "width": 64,
+    "height": 160
+  },
+  "terminals": [
+    {
+      "id": "anode",
+      "label": "A",
+      "x": 0.6,
+      "y": 0.95,
+      "handleType": "target",
+      "showLabel": true
+    },
+    {
+      "id": "cathode",
+      "label": "K",
+      "x": 0.4,
+      "y": 0.85,
+      "handleType": "target",
+      "showLabel": true
+    }
+  ],
+  "visualProperties": ["lit", "color"]
+}
